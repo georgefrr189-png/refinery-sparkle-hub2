@@ -1,0 +1,1 @@
+var e=`/assets/pipes-CRwNDvEe.jpg`,t=`/assets/tanker-Dj863fWf.jpg`;export{e as n,t};

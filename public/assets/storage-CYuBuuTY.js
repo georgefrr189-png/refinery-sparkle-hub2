@@ -1,0 +1,1 @@
+var e=`/assets/storage-CIft0Mho.jpg`;export{e as t};
